@@ -15,7 +15,7 @@ using machine learning models in R.
 
 ## Repository Structure
 - code/ - R code for data cleaning, EDA, preprocessing, and modeling
-- reports/ - Final report and contribution statement
+
 - plots/ - All visualizations
 
 ## Dataset
